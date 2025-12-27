@@ -20,7 +20,7 @@ This is the Wiki for the CMPUT 301 Project made by Team RISCVI during the Fall 2
 ## 📆 Project Milestones
 
 - **Part 1**
-  - [Team Members](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki#%E2%80%8D-team-members)
+  - [Team Members](https://github.com/basvi-chunara/Event-Management-App/wiki#%E2%80%8D-team-members)
 - **Part 2**
   - [CRC Cards](https://github.com/RISCVI-301/CMPUT301F25riscvi/wiki/CRC-Cards-(Object-Oriented-Analysis))
   - [Product Backlog](https://github.com/RISCVI-301/CMPUT301F25riscvi/issues)
