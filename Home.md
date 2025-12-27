@@ -6,14 +6,14 @@ This is the Wiki for the CMPUT 301 Project made by Team RISCVI during the Fall 2
 
 ## 🧑‍💻 Team Members
 
-| Name | CCID |
-|------|------|
-| Swayam Sagar | swayam2 |
-| Sanika Verma | sanika3 |
-| Affan Nazir | mnazir1 |
-| Muhammad Zain Asad |  masad4|
-| Basvi Chunara | basviyog |
-| Muhammad Salaar Butt | msbutt1 |
+| Name |
+|------|
+| Swayam Sagar |
+| Sanika Verma |
+| Affan Nazir |
+| Muhammad Zain Asad |
+| Basvi Chunara |
+| Muhammad Salaar Butt |
 
 ---
 
